@@ -1,0 +1,525 @@
+{
+  "source_url": "https://archive.docs.nvidia.com/nsight-systems/2024.3/UserGuide/index.html",
+  "source_html": "source/index.html",
+  "output_dir": "markdown",
+  "full_markdown": "markdown/nsight-systems-2024.3-user-guide.full.md",
+  "index_markdown": "markdown/00-index.md",
+  "section_count": 31,
+  "sections": [
+    {
+      "index": 1,
+      "id": "profiling-from-the-cli",
+      "title": "Profiling from the CLI",
+      "filename": "01-profiling-from-the-cli.md",
+      "heading_anchors": [
+        "profiling-from-the-cli",
+        "installing-the-cli-on-your-target",
+        "command-line-options",
+        "cli-global-options",
+        "cli-command-switches",
+        "cli-profile-command-switch-options",
+        "cli-analyze-command-switch-options",
+        "cli-cancel-command-switch-options",
+        "cli-export-command-switch-options",
+        "cli-launch-command-switch-options",
+        "cli-sessions-command-switch-subcommands",
+        "cli-sessions-list-command-switch-options",
+        "cli-shutdown-command-switch-options",
+        "cli-start-command-switch-options",
+        "cli-stats-command-switch-options",
+        "cli-status-command-switch-options",
+        "cli-stop-command-switch-options",
+        "example-single-command-lines",
+        "example-interactive-cli-command-sequences",
+        "example-stats-command-sequences",
+        "example-output-from-stats-option",
+        "opening-command-line-results-files-for-visualization",
+        "handling-application-launchers-mpirun-deepspeed-etc",
+        "profile-a-single-process-or-a-subset-of-processes",
+        "deepspeed",
+        "gpu-and-nic-metrics-collection"
+      ],
+      "bytes": 117897,
+      "lines": 975
+    },
+    {
+      "index": 2,
+      "id": "profiling-from-the-gui",
+      "title": "Profiling from the GUI",
+      "filename": "02-profiling-from-the-gui.md",
+      "heading_anchors": [
+        "profiling-from-the-gui",
+        "profiling-linux-targets-from-the-gui",
+        "connecting-to-the-target-device",
+        "system-wide-profiling-options",
+        "target-sampling-options",
+        "hotkey-trace-start-stop",
+        "launching-processes",
+        "profiling-windows-targets-from-the-gui",
+        "remoting-to-a-windows-based-machine",
+        "id1",
+        "target-sampling-options-on-windows",
+        "symbol-locations",
+        "system-wide-api-trace-on-windows",
+        "profiling-qnx-targets-from-the-gui"
+      ],
+      "bytes": 10659,
+      "lines": 195
+    },
+    {
+      "index": 3,
+      "id": "profiling-within-jupyterlab",
+      "title": "Profiling within JupyterLab",
+      "filename": "03-profiling-within-jupyterlab.md",
+      "heading_anchors": [
+        "profiling-within-jupyterlab"
+      ],
+      "bytes": 452,
+      "lines": 6
+    },
+    {
+      "index": 4,
+      "id": "container-and-scheduler-support",
+      "title": "Container and Scheduler Support",
+      "filename": "04-container-and-scheduler-support.md",
+      "heading_anchors": [
+        "container-and-scheduler-support",
+        "collecting-data-within-a-container",
+        "enable-docker-collection",
+        "launch-docker-collection",
+        "profiling-services-launched-via-kubernetes",
+        "gui-vnc-container",
+        "gui-webrtc-container"
+      ],
+      "bytes": 10878,
+      "lines": 278
+    },
+    {
+      "index": 5,
+      "id": "migrating-from-nvidia-nvprof",
+      "title": "Migrating from NVIDIA nvprof",
+      "filename": "05-migrating-from-nvidia-nvprof.md",
+      "heading_anchors": [
+        "migrating-from-nvidia-nvprof",
+        "using-the-product-name-cli-nvprof-command",
+        "cli-nvprof-command-switch-options",
+        "next-steps"
+      ],
+      "bytes": 4184,
+      "lines": 43
+    },
+    {
+      "index": 6,
+      "id": "direct3d-trace",
+      "title": "Direct3D Trace",
+      "filename": "06-direct3d-trace.md",
+      "heading_anchors": [
+        "direct3d-trace",
+        "d3d11-api-trace",
+        "d3d12-api-trace"
+      ],
+      "bytes": 6724,
+      "lines": 88
+    },
+    {
+      "index": 7,
+      "id": "wddm-queues",
+      "title": "WDDM Queues",
+      "filename": "07-wddm-queues.md",
+      "heading_anchors": [
+        "wddm-queues"
+      ],
+      "bytes": 1836,
+      "lines": 27
+    },
+    {
+      "index": 8,
+      "id": "wddm-hw-scheduler",
+      "title": "WDDM HW Scheduler",
+      "filename": "08-wddm-hw-scheduler.md",
+      "heading_anchors": [
+        "wddm-hw-scheduler"
+      ],
+      "bytes": 848,
+      "lines": 10
+    },
+    {
+      "index": 9,
+      "id": "vulkan-api-trace",
+      "title": "Vulkan API Trace",
+      "filename": "09-vulkan-api-trace.md",
+      "heading_anchors": [
+        "vulkan-api-trace",
+        "vulkan-overview",
+        "pipeline-creation-feedback",
+        "vulkan-gpu-trace-notes"
+      ],
+      "bytes": 3740,
+      "lines": 51
+    },
+    {
+      "index": 10,
+      "id": "stutter-analysis",
+      "title": "Stutter Analysis",
+      "filename": "10-stutter-analysis.md",
+      "heading_anchors": [
+        "stutter-analysis",
+        "fps-overview",
+        "frame-health",
+        "windows-gpu-memory-utilization",
+        "vertical-synchronization"
+      ],
+      "bytes": 12076,
+      "lines": 221
+    },
+    {
+      "index": 11,
+      "id": "openmp-trace",
+      "title": "OpenMP Trace",
+      "filename": "11-openmp-trace.md",
+      "heading_anchors": [
+        "openmp-trace"
+      ],
+      "bytes": 1524,
+      "lines": 37
+    },
+    {
+      "index": 12,
+      "id": "os-runtime-libraries-trace",
+      "title": "OS Runtime Libraries Trace",
+      "filename": "12-os-runtime-libraries-trace.md",
+      "heading_anchors": [
+        "os-runtime-libraries-trace",
+        "locking-a-resource",
+        "limitations",
+        "os-runtime-libraries-trace-filters",
+        "os-runtime-default-function-list"
+      ],
+      "bytes": 6476,
+      "lines": 305
+    },
+    {
+      "index": 13,
+      "id": "nvtx-trace",
+      "title": "NVTX Trace",
+      "filename": "13-nvtx-trace.md",
+      "heading_anchors": [
+        "nvtx-trace"
+      ],
+      "bytes": 4600,
+      "lines": 149
+    },
+    {
+      "index": 14,
+      "id": "cuda-trace",
+      "title": "CUDA Trace",
+      "filename": "14-cuda-trace.md",
+      "heading_anchors": [
+        "cuda-trace",
+        "basic-cuda-trace",
+        "launching-nvidia-nsight-compute-from-a-cuda-kernel",
+        "cuda-gpu-memory-allocation-graph",
+        "unified-memory-transfer-trace",
+        "unified-memory-cpu-page-faults",
+        "unified-memory-gpu-page-faults",
+        "cuda-graph-trace",
+        "cuda-python-backtrace",
+        "cuda-default-function-list-for-cli",
+        "cudnn-function-list-for-x86-cli"
+      ],
+      "bytes": 24642,
+      "lines": 792
+    },
+    {
+      "index": 15,
+      "id": "openacc-trace",
+      "title": "OpenACC Trace",
+      "filename": "15-openacc-trace.md",
+      "heading_anchors": [
+        "openacc-trace"
+      ],
+      "bytes": 1690,
+      "lines": 35
+    },
+    {
+      "index": 16,
+      "id": "opengl-trace",
+      "title": "OpenGL Trace",
+      "filename": "16-opengl-trace.md",
+      "heading_anchors": [
+        "opengl-trace",
+        "opengl-trace-using-command-line"
+      ],
+      "bytes": 5175,
+      "lines": 163
+    },
+    {
+      "index": 17,
+      "id": "openxr-api-trace",
+      "title": "OpenXR API Trace",
+      "filename": "17-openxr-api-trace.md",
+      "heading_anchors": [
+        "openxr-api-trace"
+      ],
+      "bytes": 685,
+      "lines": 8
+    },
+    {
+      "index": 18,
+      "id": "custom-etw-trace",
+      "title": "Custom ETW Trace",
+      "filename": "18-custom-etw-trace.md",
+      "heading_anchors": [
+        "custom-etw-trace"
+      ],
+      "bytes": 1317,
+      "lines": 14
+    },
+    {
+      "index": 19,
+      "id": "gpu-hardware-profiling",
+      "title": "GPU Hardware Profiling",
+      "filename": "19-gpu-hardware-profiling.md",
+      "heading_anchors": [
+        "gpu-hardware-profiling",
+        "gpu-context-switch",
+        "gpu-metrics",
+        "overview",
+        "launching-gpu-metrics-from-the-cli",
+        "launching-gpu-metrics-from-the-gui",
+        "sampling-frequency",
+        "available-metrics",
+        "exporting-and-querying-data",
+        "id8"
+      ],
+      "bytes": 19290,
+      "lines": 380
+    },
+    {
+      "index": 20,
+      "id": "soc-metrics",
+      "title": "SOC Metrics",
+      "filename": "20-soc-metrics.md",
+      "heading_anchors": [
+        "soc-metrics",
+        "id9",
+        "id10",
+        "launching-soc-metrics-from-the-cli",
+        "launching-soc-metrics-from-the-gui"
+      ],
+      "bytes": 6391,
+      "lines": 130
+    },
+    {
+      "index": 21,
+      "id": "cpu-profiling-on-linux",
+      "title": "CPU Profiling on Linux",
+      "filename": "21-cpu-profiling-on-linux.md",
+      "heading_anchors": [
+        "cpu-profiling-on-linux"
+      ],
+      "bytes": 11919,
+      "lines": 221
+    },
+    {
+      "index": 22,
+      "id": "nvidia-video-profiling",
+      "title": "NVIDIA Video Profiling",
+      "filename": "22-nvidia-video-profiling.md",
+      "heading_anchors": [
+        "nvidia-video-profiling",
+        "nvidia-video-hardware-profiling",
+        "limitations-requirements",
+        "running-from-the-cli",
+        "nvidia-video-codec-sdk-trace",
+        "nv-encoder-api-functions-traced-by-default",
+        "nv-decoder-api-functions-traced-by-default",
+        "nv-jpeg-api-functions-traced-by-default"
+      ],
+      "bytes": 6928,
+      "lines": 244
+    },
+    {
+      "index": 23,
+      "id": "network-communication-profiling",
+      "title": "Network Communication Profiling",
+      "filename": "23-network-communication-profiling.md",
+      "heading_anchors": [
+        "network-communication-profiling",
+        "mpi-api-trace",
+        "mpi-communication-parameters",
+        "mpi-functions-traced",
+        "openshmem-library-trace",
+        "ucx-api-trace",
+        "ucx-functions-traced",
+        "nvidia-nvshmem-and-nccl-trace",
+        "nic-metric-sampling",
+        "infiniband-switch-metric-sampling",
+        "infiniband-switch-congestion-events",
+        "id13",
+        "id14",
+        "using-the-command-line",
+        "infiniband-network-information",
+        "amazon-aws-efa-network-counters-preview"
+      ],
+      "bytes": 21454,
+      "lines": 468
+    },
+    {
+      "index": 24,
+      "id": "python-profiling",
+      "title": "Python Profiling",
+      "filename": "24-python-profiling.md",
+      "heading_anchors": [
+        "python-profiling",
+        "python-backtrace-sampling",
+        "python-functions-trace",
+        "python-gil-tracing"
+      ],
+      "bytes": 2989,
+      "lines": 61
+    },
+    {
+      "index": 25,
+      "id": "profiling-embedded-virtual-machines",
+      "title": "Profiling Embedded Virtual Machines",
+      "filename": "25-profiling-embedded-virtual-machines.md",
+      "heading_anchors": [
+        "profiling-embedded-virtual-machines"
+      ],
+      "bytes": 9717,
+      "lines": 309
+    },
+    {
+      "index": 26,
+      "id": "adding-your-own-collection-to-a-report",
+      "title": "Adding Your Own Collection to a Report",
+      "filename": "26-adding-your-own-collection-to-a-report.md",
+      "heading_anchors": [
+        "adding-your-own-collection-to-a-report",
+        "nsight-systems-plugins-preview",
+        "import-nvtxt"
+      ],
+      "bytes": 3592,
+      "lines": 104
+    },
+    {
+      "index": 27,
+      "id": "reading-your-report-in-gui",
+      "title": "Reading Your Report in GUI",
+      "filename": "27-reading-your-report-in-gui.md",
+      "heading_anchors": [
+        "reading-your-report-in-gui",
+        "generating-a-new-report",
+        "opening-an-existing-report",
+        "sharing-a-report-file",
+        "report-tab",
+        "analysis-summary-view",
+        "diagnostics-summary-view",
+        "symbol-resolution-logs-view",
+        "timeline-view",
+        "timeline",
+        "timeline-options",
+        "events-view",
+        "function-table-modes",
+        "function-table-notes",
+        "filter-dialog",
+        "example-of-using-timeline-with-function-table",
+        "multi-report-timeline-views",
+        "viewing-multiple-reports-in-separate-panes",
+        "viewing-multiple-reports-in-the-same-timeline",
+        "time-synchronization",
+        "timeline-hierarchy",
+        "example-mpi",
+        "limitations-on-syncing-multiple-reports-in-timeline",
+        "add-on-graphs-flame-graph"
+      ],
+      "bytes": 31192,
+      "lines": 514
+    },
+    {
+      "index": 28,
+      "id": "post-collection-analysis",
+      "title": "Post-Collection Analysis",
+      "filename": "28-post-collection-analysis.md",
+      "heading_anchors": [
+        "post-collection-analysis",
+        "available-export-formats",
+        "sqlite-schema-reference",
+        "sqlite-schema-event-values",
+        "common-sqlite-examples",
+        "arrow-format-description",
+        "json-and-text-format-description",
+        "statistical-analysis",
+        "statistical-reports-shipped-with-product-name",
+        "report-formatters-shipped-with-product-name",
+        "expert-systems-analysis",
+        "using-expert-system-from-the-cli",
+        "using-expert-system-from-the-gui",
+        "expert-system-rules",
+        "multi-report-analysis",
+        "available-multi-report-recipes",
+        "opening-in-jupyter-notebook",
+        "configuring-dask",
+        "tutorial-create-a-user-defined-recipe",
+        "commands"
+      ],
+      "bytes": 210124,
+      "lines": 3556
+    },
+    {
+      "index": 29,
+      "id": "visual-studio-integration",
+      "title": "Visual Studio Integration",
+      "filename": "29-visual-studio-integration.md",
+      "heading_anchors": [
+        "visual-studio-integration"
+      ],
+      "bytes": 1465,
+      "lines": 21
+    },
+    {
+      "index": 30,
+      "id": "troubleshooting",
+      "title": "Troubleshooting",
+      "filename": "30-troubleshooting.md",
+      "heading_anchors": [
+        "troubleshooting",
+        "general-troubleshooting",
+        "cli-troubleshooting",
+        "launch-processes-in-stopped-state",
+        "ld-preload",
+        "launcher",
+        "gui-troubleshooting",
+        "ubuntu-18-04-20-04-22-04-and-centos-7-8-9-with-root-privileges",
+        "ubuntu-18-04-20-04-22-04-and-centos-7-8-9-without-root-privileges",
+        "other-platforms-or-if-the-previous-steps-did-not-help",
+        "symbol-resolution",
+        "broken-backtraces-on-tegra",
+        "debug-versions-of-elf-files",
+        "logging",
+        "verbose-remote-logging-on-linux-targets",
+        "verbose-cli-logging-on-linux-targets",
+        "verbose-logging-on-windows-targets"
+      ],
+      "bytes": 19854,
+      "lines": 383
+    },
+    {
+      "index": 31,
+      "id": "other-resources",
+      "title": "Other Resources",
+      "filename": "31-other-resources.md",
+      "heading_anchors": [
+        "other-resources",
+        "training-seminars",
+        "blog-posts",
+        "feature-videos",
+        "conference-presentations",
+        "for-more-support"
+      ],
+      "bytes": 5553,
+      "lines": 64
+    }
+  ]
+}
